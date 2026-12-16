@@ -1,19 +1,13 @@
-# Hi, I'm Rijat Karki
+# Rijat Karki
 
-I'm an IT student learning Python and SQL. I like building software around everyday restaurant tasks, from taking an order to keeping track of a reservation.
+I’m an IT student interested in how software can reduce repetitive work for small businesses. I use Python to build applications and SQL to organize the data behind them.
 
-## Selected coursework
+## Selected projects
 
-### TabTap · Python
+**TabTap · Python**  
+I built a point-of-sale app that handles orders, generates receipts and tracks customer rewards across visits using JSON.
 
-I built a point-of-sale program that calculates order totals and prints receipts. I used a Python dictionary to track loyalty points and a JSON file to save them between visits.
+**Restaurant reservation database · SQL**  
+On a team project, I designed the customer and reservation tables so staff could link multiple bookings to one customer record.
 
-One checkout rule I worked on was keeping unused points. A customer with 250 points can redeem 200 for $20 off and keep 50 for the next visit.
-
-### Restaurant reservation database · SQL
-
-For this team project, I worked on the customer and reservation tables. My part focused on linking each reservation to a customer so repeat visits can share one customer record.
-
-## What I'd like to explore next
-
-I'm interested in how small businesses can use AI. One question I'd like to test is whether past orders can help a restaurant estimate how much food to prepare for a busy shift.
+I’m also interested in how small businesses can use AI to forecast demand and plan staffing.
