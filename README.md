@@ -4,10 +4,11 @@ I’m an IT student interested in how software can reduce repetitive work for sm
 
 ## Selected projects
 
-**TabTap · Python**  
+**[TabTap](https://github.com/rijatkarki/tabtap-pos) · Python**  
 I built a point-of-sale app that handles orders, generates receipts and tracks customer rewards across visits using JSON.
 
 **Restaurant reservation database · SQL**  
 On a team project, I designed the customer and reservation tables so staff could link multiple bookings to one customer record.
 
 I’m also interested in how small businesses can use AI to forecast demand and plan staffing.
+
