@@ -1,10 +1,10 @@
 # Rijat Karki
 
-I’m an IT student who picks up new tools quickly. I keep up with changes in AI and software development by trying new tools on projects I’m already working on.
+I’m an IT student who loves AI and learns by building. I pick up new tools quickly, and I’m always looking for a creative project that pushes me to learn something different.
 
-I use AI to understand unfamiliar code and track down bugs. On TabTap, I used it to review my Python code and make checkout messages clearer. I check suggestions against what the software actually does.
+What excites me about AI is how it can change the way we look at everyday problems. I use it to explore unfamiliar code and debug my projects, then test the results myself.
 
-I’m looking for an internship or entry-level IT role where I can help a team automate repetitive work and build tools people use every day.
+**[Let’s build together ↗](https://rijatkarki.github.io/#connect)** · I’m open to collaborations, internships and entry-level IT roles.
 
 ## Selected projects
 
@@ -13,3 +13,4 @@ I built a restaurant point-of-sale app that handles orders, generates receipts a
 
 **Restaurant reservation database · SQL**  
 I designed the customer and reservation tables for a team project so staff could link multiple bookings to one customer record.
+
