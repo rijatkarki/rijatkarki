@@ -4,21 +4,22 @@ I’m an IT student at Northern Virginia Community College. I use Python, SQL an
 
 ## Currently working on · ParkSense AI
 
-**It’s 11:42 PM. You’re home in a rental car. Your parking permit is still on the car at the repair shop.**
+**A car enters Lot B at 6:12 PM. It leaves at 8:47 PM. What happened in those 2 hours and 35 minutes?**
 
-The camera got the plate right. The system could still get the decision wrong.
+I’m designing software that connects to existing parking cameras and turns entry and exit readings into one visit record. It would check each readable plate against a permit database and track how long the vehicle stays in the lot.
 
-I’m designing parking software for apartment communities that gives residents a way to resolve that mismatch after hours. A resident could switch a permit to a rental for five days, then have it switch back automatically. One parking space, one active permit.
-
-**[Try the interactive concept →](https://rijatkarki.github.io/#parksense)** · Rental car, late guest or blurry plate
-
-| What I’m exploring | How it would work |
+| Time | Sample visit · Blue Toyota Camry |
 | --- | --- |
-| Existing cameras | Read a plate or permit code on compatible hardware, then check the parking zone and time against a permit database. |
-| Visitor access | Let a resident approve a short visit by phone during a property-defined grace period. |
-| Uncertain readings | Route a mismatch to staff for review. A camera reading alone should never trigger a tow. |
+| 6:12 PM | Camera 01 flags a blurry plate at the north entrance and immediately alerts management. |
+| 6:13 PM | A clearer frame shows DEMO-042. No resident match. The car is marked as a possible visitor. |
+| 6:16 PM | A resident confirms the guest. The timer keeps running from the original entry. |
+| 8:47 PM | Camera 02 matches the plate at the south exit and closes the visit. |
 
-**Progress** · The interactive preview uses fictional data. Next I’ll model temporary permits in Python and SQL and test what happens when two permits overlap. Live camera integration is still planned.
+A missing plate would also trigger an immediate review. An active resident permit would confirm a registered car. An unfamiliar plate alone doesn’t establish a violation.
+
+**[View the full visit record →](https://rijatkarki.github.io/#parksense)**
+
+**Stage** · Laptop design preview with fictional data. I plan to test permit matching and visit timing in Python and SQL before connecting live cameras and notifications.
 
 **[Let’s build together ↗](https://rijatkarki.github.io/#connect)** · I’m open to collaborations, internships and entry-level IT roles.
 
