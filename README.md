@@ -2,7 +2,7 @@
 
 I’m an IT student at Northern Virginia Community College. I use Python, SQL and AI to explore problems I run into in everyday life.
 
-## Currently working on · ParkSense AI
+## Currently working on · ParkCamera.ai
 
 **A car enters Lot B at 6:12 PM. It leaves at 8:47 PM. What happened in those 2 hours and 35 minutes?**
 
@@ -17,7 +17,7 @@ I’m designing software that connects to existing parking cameras and turns ent
 
 A missing plate would also trigger an immediate review. An active resident permit would confirm a registered car. An unfamiliar plate alone doesn’t establish a violation.
 
-**[View the full visit record →](https://rijatkarki.github.io/#parksense)**
+**[View the full visit record →](https://rijatkarki.github.io/#parkcamera)**
 
 **Stage** · Laptop design preview with fictional data. I plan to test permit matching and visit timing in Python and SQL before connecting live cameras and notifications.
 
